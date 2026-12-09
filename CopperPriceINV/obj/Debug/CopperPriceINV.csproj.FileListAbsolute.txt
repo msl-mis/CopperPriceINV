@@ -13,3 +13,10 @@ D:\_SourseCode\CopperPriceINV\CopperPriceINV\obj\Debug\CopperPriceINV.csproj.Ass
 D:\_SourseCode\CopperPriceINV\CopperPriceINV\obj\Debug\CopperPriceINV.csproj.CoreCompileInputs.cache
 D:\_SourseCode\CopperPriceINV\CopperPriceINV\obj\Debug\CopperPriceINV.exe
 D:\_SourseCode\CopperPriceINV\CopperPriceINV\obj\Debug\CopperPriceINV.pdb
+D:\Claude\VS Code\CopperPriceINV\CopperPriceINV\bin\Debug\CopperPriceINV.exe.config
+D:\Claude\VS Code\CopperPriceINV\CopperPriceINV\bin\Debug\CopperPriceINV.exe
+D:\Claude\VS Code\CopperPriceINV\CopperPriceINV\bin\Debug\CopperPriceINV.pdb
+D:\Claude\VS Code\CopperPriceINV\CopperPriceINV\obj\Debug\CopperPriceINV.csproj.AssemblyReference.cache
+D:\Claude\VS Code\CopperPriceINV\CopperPriceINV\obj\Debug\CopperPriceINV.csproj.CoreCompileInputs.cache
+D:\Claude\VS Code\CopperPriceINV\CopperPriceINV\obj\Debug\CopperPriceINV.exe
+D:\Claude\VS Code\CopperPriceINV\CopperPriceINV\obj\Debug\CopperPriceINV.pdb
